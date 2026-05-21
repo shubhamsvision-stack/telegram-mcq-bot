@@ -1,0 +1,10 @@
+Question,A,B,C,D,Answer
+"Which of the following operators connects a structure variable and its element?",Dot operator,Plus operator,Minus operator,Multiply operator,0
+"Which of the following is not a top-down language?",C,FORTRAN,JAVA,Pascal,1
+"Which one of the following attributes is required for internal linking in HTML?",Name,Align,Body,Link,0
+"Which one of the following types of operating systems is designed to respond to an event within a predetermined time?",Embedded,Real time,Multiuser,Synchronized,1
+"What is the decimal equivalent of the hexadecimal number 5A6D?",23149,23148,23147,13149,0
+"Which one of the following is not a correct IP address?",192.111.2.23,102.45.221.710,102.45.201.22,250.234.123.124,1
+"In mesh topology, if we have six computers, how many links must be there?",6,12,13,15,3
+"The binary equivalent of the octal number 473 is",100111011,100111111,110111011,110001011,0
+"Which one among the following commands is used to check the error status of hard disk drive?",CHKDK,CHECKDISK,CHKDSK,DSKCHK,2
